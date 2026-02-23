@@ -1,0 +1,21 @@
+What is Artificial Intelligence (AI)?
+Artificial Intelligence (AI) is a field of computer science that focuses on creating systems or
+machines that can perform tasks that normally require human intelligence.
+What AI Can Do
+1 Learn from data (Machine Learning)
+2 Understand language (chatbots and voice assistants)
+3 Recognize images and videos
+4 Make predictions
+5 Automate tasks
+Types of AI
+1 Narrow AI (Weak AI): AI designed for a specific task like spam filters or recommendation
+systems.
+2 General AI (Strong AI): AI that can perform any intellectual task like humans (still under
+research).
+3 Super AI: A theoretical AI that would be smarter than humans.
+Key Areas of AI
+1 Machine Learning (ML)
+2 Deep Learning
+3 Natural Language Processing (NLP)
+4 Computer Vision
+5 Robotics
